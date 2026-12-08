@@ -3,8 +3,8 @@
 Proyecto Integrador · Informática, 3.er semestre · Tecnológico Nacional de México  
 Asignaturas evaluadas: Estructura de Datos (AED-1026) e Ingeniería de Software (IFE-1015)
 
-**Integrantes:** _[Nombre del Integrante A]_ y _[Nombre del Integrante B]_  
-**Docente:** _[Nombre del docente]_
+**Integrantes:** _Lia Kei Uchino Bonney_ y _Elizabeth Anabely García_  
+**Docentes:** _Rubén Miguel Riojas_ y _Mayela Valdez Zamarron_
 
 ## 1. Descripción
 
